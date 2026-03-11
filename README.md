@@ -1,4 +1,4 @@
-# ArqTech Engenharia
+# ArqTech Engenharia ⚙️⚒️
 
 Você já passou pela dificuldade de encontrar materiais de construção de qualidade, com bom preço e entrega rápida? Pensando nisso, criamos o ArqTech, um site completo para quem quer construir ou reformar sem dor de cabeça.
 
@@ -15,3 +15,15 @@ Também mostramos os produtos mais vendidos e avaliações de outros clientes, o
 Além disso, oferecemos um guia gratuito com dicas de reforma, como forma de ajudar e gerar valor para o cliente desde o começo. E quem quiser pode criar uma conta para acompanhar seus pedidos e planejar a obra, criando um relacionamento duradouro com a loja.
 
 O Arqtech também destaca sempre os novos produtos e publica histórias reais de pessoas que conseguiram realizar o sonho da casa própria com nossos materiais – isso inspira e aproxima o cliente.
+
+            🧱🧱🧱🧱🧱
+______________________________________
+
+
+CONTRIBUINTES >
+
+● Giovanni Montagnano Oliveira
+
+● Gabriel Alves de Oliveira
+
+● Kauã Ramos
