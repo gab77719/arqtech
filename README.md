@@ -22,8 +22,8 @@ ______________________________________
 
 CONTRIBUINTES >
 
-● Giovanni Montagnano Oliveira
+● [Giovanni Montagnano Oliveira](https://github.com/)
 
-● Gabriel Alves de Oliveira
+● [Gabriel Alves de Oliveira](https://github.com/gabdofluxo)
 
-● Kauã Ramos
+● [Kauã Ramos](https://github.com/Preto-ai)
