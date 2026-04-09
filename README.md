@@ -22,7 +22,7 @@ ______________________________________
 
 CONTRIBUINTES >
 
-● [Giovanni Montagnano Oliveira](https://github.com/)
+● [Giovanni Montagnano Oliveira](https://github.com/Giovanni12344)
 
 ● [Gabriel Alves de Oliveira](https://github.com/gabdofluxo)
 
